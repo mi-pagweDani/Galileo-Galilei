@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre la vida de Galielo y más.">
+  <meta name="keywords" content="Nacimiento, construbuciones cientificas, muerte">
+  <meta name="author" content="Daniela">
+  <title>Biografia de Galileo Galilei</title>
+  <link rel="stylesheet" href="Biografia.css">
+</head>
+<body>
+     
+
+
+<!-- Header mejorado y estilizado -->
+<header class="main-header">
+  <nav class="nav container">
+    <!-- Logo / Nombre del sitio -->
+    <a href="Biografia.html" class="nav__logo" aria-label="Regresar a la página principal">
+      🌌 AI Prompts
+    </a>
+
+    <!-- Menú de navegación -->
+    <ul class="nav__list">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li>
+        <a href="https://historia.nationalgeographic.com.es/a/galileo-astronomo-mas-persistente_16083" 
+           class="nav__link nav__link--external" 
+           target="_blank" 
+           rel="noopener noreferrer">
+          Historia oficial 🔗
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Estilos embebidos para que brille ✨ -->
+  <style>
+    .main-header {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #f0f4f8;
+      padding: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+    }
+
+    .nav__logo {
+      font-size: 1.75rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: #e6f4ff;
+      transition: transform 0.3s ease;
+    }
+
+    .nav__logo:hover {
+      transform: scale(1.05);
+    }
+
+    .nav__list {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav__link {
+      text-decoration: none;
+      color: #c5d9e8;
+      font-size: 1.05rem;
+      font-weight: 500;
+      padding: 0.5rem 0.75rem;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .nav__link:hover,
+    .nav__link:focus {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .nav__link--external::after {
+      content: "";
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      margin-left: 4px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23c5d9e8'%3E%3Cpath d='M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z'/%3E%3C/svg%3E") no-repeat center center;
+      background-size: contain;
+      vertical-align: middle;
+    }
+
+    @media (max-width: 768px) {
+      .nav {
+        flex-direction: column;
+        padding: 1rem;
+      }
+
+      .nav__list {
+        margin-top: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</header>
+  <!-- Hero Section -->
+<section class="hero">
+  <div class="hero__content">
+    <!-- Título centrado -->
+    <h1 class="hero__title">Biografía</h1>
+  <style>
+    /* === VARIABLES === */
+    :root {
+      --space-bg: #0a0e17;
+      --navy: #0f1b2e;
+      --gold: #ffd700;
+      --card-bg: rgba(15, 27, 46, 0.75);
+    }
+
+    /* === RESET & BODY === */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background-color: var(--space-bg);
+      color: #e0e0e0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    /* === EFECTOS ESPACIALES === */
+    #stars-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: -3;
+    }
+
+    .star {
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle var(--duration, 4s) infinite ease-in-out;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+
+    .star-fall {
+      position: absolute;
+      top: -20px;
+      width: 3px;
+      height: 60px;
+      background: linear-gradient(to bottom, rgba(255,255,255,0), white, rgba(255,255,255,0));
+      border-radius: 50%;
+      filter: blur(1px);
+      transform: rotate(30deg);
+      opacity: 0;
+      animation: fall var(--duration, 6s) linear forwards;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translate(0, 0) rotate(30deg);
+        opacity: 0;
+      }
+      10%, 90% {
+        opacity: 1;
+      }
+      100% {
+        transform: translate(calc(var(--dx,1)*300px), calc(var(--dy,1)*800px)) rotate(30deg);
+        opacity: 0;
+      }
+    }
+
+    .planet {
+      position: absolute;
+      border-radius: 50%;
+      z-index: -2;
+    }
+
+    .p1 {
+      width: 60px;
+      height: 60px;
+      background: radial-gradient(circle, #a85751, #5d2a2a);
+      top: 20%;
+      right: 15%;
+      box-shadow: 0 0 20px rgba(168, 87, 81, 0.6);
+      animation: float 25s infinite ease-in-out;
+    }
+
+    .p2 {
+      width: 40px;
+      height: 40px;
+      background: radial-gradient(circle, #4a90e2, #1a3a5f);
+      bottom: 30%;
+      left: 25%;
+      box-shadow: 0 0 15px rgba(74, 144, 226, 0.5);
+      animation: float 35s infinite ease-in-out reverse;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0); }
+      25% { transform: translate(-20px, -15px); }
+      50% { transform: translate(10px, -25px); }
+      75% { transform: translate(15px, 10px); }
+    }
+
+    /* === CONTENIDO === */
+    header {
+      background: rgba(10, 14, 23, 0.9);
+      padding: 1rem;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      color: var(--gold);
+      margin: 0;
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid rgba(255, 215, 0, 0.15);
+      border-radius: 16px;
+      padding: 2rem;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .section-title {
+      color: var(--gold);
+      margin: 1.5rem 0 1rem;
+      font-size: 1.6rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+      text-align: center;
+    }
+
+    ul {
+      padding-left: 1.8rem;
+      margin: 0.8rem 0;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    p, li {
+      font-size: 1.05rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #a0a0b0;
+      font-size: 0.95rem;
+      border-top: 1px solid rgba(255, 215, 0, 0.05);
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      .card { padding: 1.5rem; }
+      .section-title { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✦ FONDO ESPACIAL ✦ -->
+  <div id="stars-container"></div>
+  <div class="planet p1"></div>
+  <div class="planet p2"></div>
+
+  <!-- ✦ CONTENIDO ✦ -->
+  <header>
+    <h1>Galileo Galilei</h1>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>¿Quién fue Galileo Galilei?</h2>
+      <p><strong>Galileo Galilei (1564–1642)</strong> fue un astrónomo, físico, matemático e ingeniero italiano, considerado el <strong>padre de la ciencia moderna</strong> por ser pionero del método científico basado en la observación y la experimentación.</p>
+
+      <h3 class="section-title">📌 Nacimiento y formación</h3>
+      <p>Nació el <strong>15 de febrero de 1564 en Pisa</strong>. Su padre lo orientó a estudiar medicina, pero abandonó la carrera para dedicarse a las <strong>matemáticas y la física</strong>, disciplinas en las que pronto destacó.</p>
+
+      <h3 class="section-title">🔭 Contribuciones científicas</h3>
+      <ul>
+        <li>Formuló los principios del <strong>movimiento y la inercia</strong>.</li>
+        <li>En 1609 construyó su propio <strong>telescopio</strong> (10 aumentos).</li>
+        <li>Descubrió las <strong>cuatro lunas mayores de Júpiter</strong> (Io, Europa, Ganímedes y Calisto).</li>
+        <li>Observó las <strong>fases de Venus</strong>, manchas solares y montañas en la Luna.</li>
+        <li>Publicó sus hallazgos en <em>Siderius Nuncius</em> (1610).</li>
+      </ul>
+
+      <h3 class="section-title">⛔ Conflicto con la Iglesia</h3>
+      <p>Sus descubrimientos respaldaban el <strong>modelo heliocéntrico de Copérnico</strong>, en conflicto con la doctrina católica. En <strong>1633 fue juzgado por la Inquisición</strong>, obligado a retractarse y condenado a arresto domiciliario de por vida.</p>
+
+      <h3 class="section-title">🕊️ Legado</h3>
+      <p>Murió el <strong>8 de enero de 1642</strong> en Arcetri. En <strong>1992</strong>, el Papa Juan Pablo II reconoció oficialmente que la condena fue un error. Galileo dejó una frase mítica: <em>«Eppur si muove»</em> (“Y sin embargo, se mueve”).</p>
+    </div>
+  </main>
+
+   <a href="https://historia.nationalgeographic.com.es/a/galileo-astronomo-mas-persistente_16083" class="btn btn--primary" target="_blank" rel="noopener">Saber un poco mas de la historia</a>
+    </div>
+  </section>
+
+  <!-- Galería de Imágenes -->
+  <section class="gallery">
+    <h2 class="section-title">Galería de Galileo</h2>
+    <div class="gallery__grid">
+    <img src="https://th.bing.com/th/id/OIP.7dQHIfsT6C53EhjKqrKhyAHaEK?w=332&h=187&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" alt="Jupiter y venus" loading="lazy" class="gallery__img">
+    <img src="data:image/webp;base64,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" alt="Telescopio" loading="lazy" class="gallery__img">
+    <img src="data:image/webp;base64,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" alt="Iglesia" loading="lazy" class="gallery__img">
+    </div>
+  </section>
+
+  <section class="video-section">
+  <h2 class="section-title">Padre de la física moderna</h2>
+
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/kMRFtXmXee4"
+      title="Galileo Galilei: Padre de la física moderna, astronomía y ciencia"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <p class="video-description">
+    Explicamos la vida de este matemático, físico, astrónomo y profesor italiano, considerado el padre de la ciencia moderna.
+  </p>
+</section>
+
+
+ 
+
+
+  <!-- Testimonios -->
+  <section class="testimonials">
+    <h2 class="section-title">Testimonios de Usuarios</h2>
+    <div class="testimonials__list">
+    <div class="testimonial">
+    <img src="data:image/webp;base64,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" alt="Avatar de usuario 1" class="testimonial__avatar" loading="lazy">
+    <blockquote class="testimonial__text">""Es el padre de la ciencia moderna: su método de observación y experimentación cambió para siempre la forma en que investigamos el mundo.""</blockquote>
+    <cite class="testimonial__author">Danna.</cite>
+    </div>
+    <div class="testimonial">
+    <img src="https://th.bing.com/th/id/OIP.TIQ2qOS63tTNfNma8KDX_gHaE8?w=283&h=189&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" alt="Avatar de usuario 2" class="testimonial__avatar" loading="lazy">
+    <blockquote class="testimonial__text">"Es un símbolo de la lucha por la libertad intelectual: se atrevió a cuestionar el dogma, a pesar de las consecuencias que sufrió."</blockquote>
+    <cite class="testimonial__author">Mariana G.</cite>
+    </div>
+    <div class="testimonial">
+    <img src="https://th.bing.com/th/id/OIP.k5eM_NL6Tk7FMEYIUTvjjwHaE7?w=294&h=196&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" alt="Avatar de usuario 3" class="testimonial__avatar" loading="lazy">
+    <blockquote class="testimonial__text">"Es un genio con defectos: sus descubrimientos fueron revolucionarios, pero su terquedad agravó su conflicto con la Iglesia.."</blockquote>
+    <cite class="testimonial__author">Mauro H.</cite>
+    </div>
+    </div>
+  </section>
+
+  <!-- Enlace prominente -->
+  <section class="cta-section">
+    <a href="https://chat.openai.com/" class="btn btn--secondary" target="_blank" rel="noopener">Ir a la historia oficial</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <p>&copy; 2025 @Daniela. Todos los derechos reservados.</p>
+    <a href="index.html" class="footer__back" aria-label="Regresar a la página principal">Volver al inicio</a>
+  </footer>
+  </script>
+</body>
+</html>
+
+  <!-- ✦ JS: ESTRELLAS Y METEOROS ✦ -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('stars-container');
+      if (!container) return;
+
+      // ✦ 300 estrellas fijas (parpadeo)
+      for (let i = 0; i < 300; i++) {
+        const star = document.createElement('div');
+        star.className = 'star';
+        star.style.left = `${Math.random() * 100}%`;
+        star.style.top = `${Math.random() * 100}%`;
+        star.style.width = star.style.height = `${Math.random() * 2 + 0.7}px`;
+        star.style.setProperty('--duration', `${2 + Math.random() * 5}s`);
+        container.appendChild(star);
+      }
+
+      // ✦ Meteoros (cada 2–4 segundos)
+      function createMeteor() {
+        const m = document.createElement('div');
+        m.className = 'star-fall';
+        m.style.left = `${Math.random() * 100}%`;
+        m.style.setProperty('--dx', (Math.random() - 0.5) * 3);
+        m.style.setProperty('--dy', 0.8 + Math.random() * 0.7);
+        m.style.setProperty('--duration', `${3 + Math.random() * 3}s`);
+        document.body.appendChild(m);
+        setTimeout(() => m.remove(), 6000);
+      }
+
+      setInterval(createMeteor, 3000);
+      for (let i = 0; i < 5; i++) setTimeout(createMeteor, i * 800);
+    });
+  </script>
+
+</body>
+</html>

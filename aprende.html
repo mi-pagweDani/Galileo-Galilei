@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprende hacer un metodo cientifico</title>
+  <style>
+    /* ===== ESTILOS GENERALES ===== */
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(120deg, #ff758f, #c96ccd, #8a5ebd, #5a4aa7);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease-in-out infinite;
+    }
+    @keyframes gradientBG {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ===== CONTENEDOR PRINCIPAL ===== */
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: 60px auto;
+      background: rgba(255, 248, 252, 0.92);
+      color: #333;
+      border-radius: 18px;
+      box-shadow: 0 8px 32px rgba(90, 74, 167, 0.25);
+      padding: 40px 32px;
+      backdrop-filter: blur(6px);
+      box-sizing: border-box;
+      border: 1px solid rgba(201, 108, 205, 0.2);
+    }
+
+    /* ===== TÍTULOS ===== */
+    h1 {
+      font-size: 2.6rem;
+      margin-bottom: 0.5em;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 8px rgba(138, 94, 189, 0.2);
+      color: #5a4aa7;
+    }
+
+    h2 {
+      color: #c96ccd;
+      margin-top: 2em;
+      margin-bottom: 0.5em;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      display: block;
+      width: 40px;
+      height: 3px;
+      background: linear-gradient(to right, #ff758f, #c96ccd);
+      margin-top: 6px;
+      border-radius: 2px;
+    }
+
+    /* ===== TEXTO ===== */
+    p {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: #444;
+    }
+
+    ul {
+      margin-left: 1.5em;
+      font-size: 1.08rem;
+      color: #555;
+    }
+
+    /* ===== LOGO ===== */
+    .logo {
+      width: 60px;
+      margin-bottom: 1.5em;
+      filter: drop-shadow(0 2px 8px rgba(201, 108, 205, 0.4));
+    }
+
+    /* ===== FILA DE IMÁGENES ===== */
+    .img-row {
+      display: flex;
+      gap: 18px;
+      justify-content: center;
+      margin: 2em 0 1.5em;
+      flex-wrap: wrap;
+    }
+
+    .img-row img {
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(138, 94, 189, 0.25);
+      width: 210px;
+      height: 140px;
+      object-fit: cover;
+      transition: transform 0.2s ease;
+    }
+
+    .img-row img:hover {
+      transform: scale(1.06) rotate(-2deg);
+      box-shadow: 0 6px 20px rgba(255, 117, 143, 0.4);
+    }
+
+    /* ===== VIDEO ===== */
+    .video-container {
+      margin: 2em 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .video-container iframe {
+      border-radius: 14px;
+      box-shadow: 0 4px 24px rgba(138, 94, 189, 0.3);
+      width: 100%;
+      max-width: 480px;
+      height: 270px;
+    }
+
+    .video-fallback {
+      background: #f8f0ff;
+      border-radius: 12px;
+      padding: 1.2em;
+      text-align: center;
+      max-width: 480px;
+      color: #8a5ebd;
+      font-weight: 500;
+      border: 1px dashed #c96ccd;
+    }
+
+    /* ===== NAVEGACIÓN ===== */
+    nav {
+      margin-top: 2.5em;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(120deg, #ff758f, #c96ccd, #8a5ebd);
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 8px rgba(138, 94, 189, 0.2);
+    }
+
+    nav a:hover {
+      transform: translateY(-2px) scale(1.05);
+      box-shadow: 0 4px 12px rgba(201, 108, 205, 0.4);
+    }
+
+    /* ===== PIE DE VIDEO ===== */
+    .video-caption {
+      margin-top: 0.8em;
+      text-align: center;
+      font-size: 1.05rem;
+      color: #8a5ebd;
+      max-width: 500px;
+    }
+  </style>
+</head>
+<body>
+ 
+
+    <nav>
+      <a href="metodo.html" target="_blank" rel="noopener">✨ Metodo cientifico</a>
+      <a href="index.html" target="_blank" rel="noopener">🏡 Página principal</a>
+    </nav>
+
+    <h1>Aprende hacer un metodo cientifico</h1>
+    <p>
+      <strong>Metodo cientifico </strong>, El método científico es un proceso sistemático y riguroso para investigar fenómenos naturales, obtener conocimientos fiables y explicar el mundo. Se basa en observaciones, formulación de hipótesis (suposiciones probables), pruebas mediante experimentos o estudios controlados, análisis de datos (generalmente matemático) y formulación de leyes o teorías —que luego se pueden revisar o actualizar con nuevos datos. Su objetivo es garantizar que los descubrimientos sean verificables, replicables y libres de prejuicios.
+    </p>
+
+    <div class="img-row">
+      <img 
+        src="https://th.bing.com/th/id/OIP.5Jxd62zc6bHHqaT0_YkFbQHaEK?w=297&h=180&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" 
+        alt="Metodo cientifico"
+        loading="lazy"
+      >
+      <img 
+        src="https://th.bing.com/th/id/OIP.YlUwyMt1c75K-3g-NG7VrQHaEK?w=271&h=180&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" 
+        alt="Paso cientifico"
+        loading="lazy"
+      >
+      <img 
+        src="https://th.bing.com/th/id/OIP.Xnm-g9Il0uWWoNyaDgj4gwHaEw?w=291&h=187&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" 
+        alt="Experimentacion"
+        loading="lazy"
+      >
+    </div>
+
+    <h2>El método científico es fundamental porque:</h2>
+    <ul>
+      <li><strong>Garantiza fiabilidad:</strong>  Evita prejuicios y asegurase que los conocimientos se basen en hechos medibles y verificables</li>
+      <li><strong>Permite progreso:</strong> - Al permitir replicar experimentos y actualizar teorías con nuevos datos, impulsa el descubrimiento continuo.</li>
+      <li><strong>Soluciona problemas:</strong> A Se aplica en áreas como medicina, tecnología y medio ambiente para crear soluciones efectivas (ej: vacunas, energías renovables).
+    </ul>
+
+    <h3>Importancia del metodo cientifico</h3>
+     <li><strong>Garantiza fiabilidad:</strong>  Evita prejuicios y asegurase que los conocimientos se basen en hechos medibles y verificables.
+    <li><strong>Permite progreso:</strong>  Al permitir replicar experimentos y actualizar teorías con nuevos datos, impulsa el descubrimiento continuo.
+    <li><strong>Soluciona problemas:</strong> A Se aplica en áreas como medicina, tecnología y medio ambiente para crear soluciones efectivas (ej: vacunas, energías renovables).
+   
+   
+
+    <div class="video-container">
+      <iframe 
+        src="https://youtu.be/hJOypWMQqvs?si=YvYuMkbyLUYp0MKf" 
+        title="metodo cientifico"
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        allowfullscreen
+        loading="lazy"
+      ></iframe>
+      <p class="video-caption">
+        🌟 Google Notebook LM | Una solución innovadora 🎓 para docentes y alumnos
+      </p>
+      <noscript>
+        <div class="video-fallback">
+          ⚠️ Activa JavaScript para visualizar el contenido multimedia.
+        </div>
+      </noscript>
+    </div>
+
+    <h2>Ejemplo:¿La luz afecta elcrecimiento fr ls plantas?</h2>
+  
+<p>  Observación: Noto que las plantas de mi terraza que están al sol crecen más altas que las que están en la sombra. Me pregunto si la luz es la causa.</p>
+<p>2. Investigación previa: Consulto un libro y veo que las plantas necesitan luz para la fotosíntesis, pero quiero comprobarlo yo mismo.</p>
+<p>tesis: "Las plantas que reciben más luz natural crecen más rápido y alcanzan mayor altura en un mes que las que reciben poca luz"</p>  
+<p>4. Experimento: Tomo 6 plantas iguales (mismo tipo, tamaño y tierra), las coloco en macetas iguales y les doy la misma cantidad de agua todos los días. Dejo 3 en un balcón con sol directo (grupo experimental) y 3 en un cuarto con poca luz (grupo control).</p>  <nav>
+<p>5. Recolección y análisis de datos: Cada semana mido la altura de cada planta y anoto los números. Al final del mes, calculo el promedio: las del sol tienen 25 cm de promedio, las de la sombra 12 cm</p>  <nav>
+<p>6. Conclusión: Los datos confirman mi hipótesis: la luz natural ayuda al crecimiento mayor de estas plantas</p>  <nav>
+      <a href="index.html" target="_blank" rel="noopener">🏡 Inicio</a>
+      <a href="metodo.html" target="_blank" rel="noopener">✨ Metodo cientifico</a>
+      <a href="Biografia.html" target="_blank" rel="noopener">🤖 Biografia</a>>
+      <a href="conflictos.html" target="_blank" rel="noopener">🧠 conflictos</a>
+      <a href="Descubrimientos.html" target="_blank" rel="noopener">🐼 Descubrimientos</a>
+    
+    </nav>
+  </div>
+</body>
+</html>

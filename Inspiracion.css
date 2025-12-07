@@ -1,0 +1,337 @@
+/* ===========================
+   RESET Y TIPOGRAFÍA
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #2d2d2d;
+  background: linear-gradient(135deg, #9c4b87, #d07cff);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+  overflow-x: hidden;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===========================
+   BARRA DE PROGRESO
+=========================== */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 5px;
+  background: #f15bb5;
+  width: 0;
+  z-index: 1000;
+  box-shadow: 0 0 10px #f15bb5;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+.header {
+  width: 100%;
+  padding: 20px 50px;
+  position: fixed;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #1a1217;
+  text-shadow: 0 0 10px #161068;
+}
+
+/* ===========================
+   HERO
+=========================== */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 120px 50px 80px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 60px;
+  font-weight: 900;
+  text-shadow: 0 0 20px #04033f;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #7f97e7;
+}
+
+.hero-description {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 700px;
+  text-shadow: 0 0 5px #816a78;
+  margin: 0 auto 30px;
+}
+
+.btn-container {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 30px;
+  margin-right: 15px;
+  border-radius: 50px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+  transition: 0.4s;
+}
+
+.btn-primary {
+  background: #18126d;
+  color: #0a0133;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 25px #151c81;
+  transform: translateY(-3px);
+}
+
+.btn-secondary {
+  background: #701c5a;
+  color: #421c52;
+}
+
+.btn-secondary:hover {
+  box-shadow: 0 0 25px #9c4b87;
+  transform: translateY(-3px);
+}
+
+/* ===========================
+   SECCIONES CENTRADAS
+=========================== */
+.section {
+  padding: 80px 50px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 30px;
+  margin: 40px auto;
+  max-width: 1200px;
+  box-shadow: 0 0 30px #22064e;
+  backdrop-filter: blur(10px);
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: 900;
+  margin-bottom: 15px;
+  text-shadow: 0 0 20px #9b7ecf;
+}
+
+.section-subtitle {
+  font-size: 20px;
+  margin-bottom: 50px;
+  text-shadow: 0 0 10px #5b9cf1;
+}
+
+/* ===========================
+   TARJETAS DE CARACTERÍSTICAS
+=========================== */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+  transition: 0.4s;
+  max-width: 350px;
+}
+
+.feature-card:hover {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 25px #051b42;
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #7ebaf1;
+  text-shadow: 0 0 15px #2a2552;
+}
+
+.feature-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #2d2d2d;
+}
+
+/* ===========================
+   VIDEOS
+=========================== */
+.videos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.video-card {
+  background: rgba(15, 18, 40, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(100, 160, 255, 0.25);
+  overflow: hidden;
+  width: 550px;
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 315px;
+}
+
+@media (max-width: 768px) {
+  .video-card {
+    width: 90%;
+  }
+}
+
+/* ===========================
+   CTA
+=========================== */
+.cta-section {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 80px 50px;
+  border-radius: 30px;
+  box-shadow: 0 0 30px #0b4f69;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+.footer {
+  text-align: center;
+  padding: 40px 50px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.footer-link {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #0d7bad;
+  text-shadow: 0 0 10px #1a1dd6;
+}
+
+.footer-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #331142;
+}
+/* Estilo de los testimonios */
+.testimonials-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* Espacio entre cuadros */
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.testimonial-card {
+  background-color: #c2cbf3; /* Color de fondo del cuadro */
+  border-radius: 12px;        /* Bordes redondeados */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Sombra */
+  padding: 20px;
+  max-width: 300px;
+  flex: 1 1 300px;  /* flexible y mínimo 300px */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.testimonial-text {
+  font-style: italic;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.testimonial-author {
+  font-weight: bold;
+  color: #333;
+  text-align: right;
+}
+
+/* ===========================
+   ANIMACIONES
+=========================== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-in-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

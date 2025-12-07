@@ -1,0 +1,168 @@
+
+
+/* Hero centrado con cuadro */
+.hero__centered {
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 2rem 2.5rem;
+  background: rgba(15, 18, 40, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(100, 160, 255, 0.25);
+  text-align: center;
+}
+
+/* ===========================
+
+   RESET Y VARIABLES
+   =========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --space-bg: radial-gradient(circle at 20% 30%, #0a0f2d, #02030f 60%, #000 100%);
+  --navy-dark: #06081d;
+
+  --gold: #ffd770;
+  --aqua: #6edcff;
+
+  --star-white: #ffffff;
+  --cosmic-purple: #a45bff;
+  --cosmic-blue: #1ca8ff;
+
+  --text-light: #e9e9f5;
+  --text-muted: #aab1d4;
+
+  --card-bg: rgba(15, 18, 40, 0.55);
+  --card-border: rgba(255, 215, 0, 0.15);
+  --shadow-glow: 0 0 25px rgba(100, 160, 255, 0.25);
+
+  --transition: all 0.35s cubic-bezier(.19,1,.22,1);
+}
+
+/* ===========================
+   FONDO UNIVERSO
+   =========================== */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: var(--space-bg);
+  color: var(--text-light);
+  overflow-x: hidden;
+  line-height: 1.6;
+  background-attachment: fixed;
+}
+
+/* Capas para estrellas, cometas, planetas, nebulosas */
+#stars-container, #space-objects {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  z-index: -3;
+  pointer-events: none;
+}
+
+/* ===========================
+   ESTRELLAS
+   =========================== */
+.star {
+  position: absolute;
+  width: var(--size, 2px);
+  height: var(--size, 2px);
+  background: white;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 6px white);
+  animation: twinkle var(--duration, 4s) infinite ease-in-out;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.4); }
+  100% { opacity: 0.2; transform: scale(1); }
+}
+
+/* ===========================
+   NEBULOSAS
+   =========================== */
+.nebula-floating {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.18;
+  mix-blend-mode: screen;
+  background: radial-gradient(circle, #8247ff40, #3a7bff30, transparent 70%);
+  animation: float 14s infinite alternate ease-in-out;
+}
+
+@keyframes float {
+  0%   { transform: translateY(0) translateX(0) scale(1); }
+  100% { transform: translateY(60px) translateX(40px) scale(1.15); }
+}
+
+/* ===========================
+   COMETAS
+   =========================== */
+.comet {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 20px white;
+  opacity: 0;
+  width: 4px;
+  height: 4px;
+  animation: comet 8s ease-out forwards;
+}
+
+@keyframes comet {
+  0%   { opacity: 0; transform: translate(0,0) scale(1); }
+  15%  { opacity: 1; }
+  100% {
+    transform: translate(calc(350px * var(--dx)), calc(350px * var(--dy))) scale(0.15);
+    opacity: 0;
+  }
+}
+
+/* ===========================
+   PLANETAS FLOTANTES
+   =========================== */
+.planet {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #ffcc77, #ff8800);
+  box-shadow: 0 0 20px rgba(255, 136, 0, 0.6), 0 0 40px rgba(255, 204, 119, 0.4);
+  animation: floatPlanet var(--float-duration, 20s) infinite alternate ease-in-out;
+}
+
+.planet-blue {
+  background: radial-gradient(circle at 30% 30%, #77ccff, #1188ff);
+  box-shadow: 0 0 25px rgba(17,136,255,0.6), 0 0 45px rgba(119,204,255,0.4);
+}
+
+.planet-purple {
+  background: radial-gradient(circle at 30% 30%, #c77fff, #8800ff);
+  box-shadow: 0 0 25px rgba(136,0,255,0.6), 0 0 45px rgba(199,127,255,0.4);
+}
+
+@keyframes floatPlanet {
+  0%   { transform: translate(0,0) scale(1); }
+  50%  { transform: translate(var(--dx, 50px), var(--dy, 50px)) scale(1.05); }
+  100% { transform: translate(calc(var(--dx, 50px) * -1), calc(var(--dy, 50px) * -1)) scale(1); }
+}
+
+/* ===========================
+   ORBITAS
+   =========================== */
+.orbit {
+  position: absolute;
+  border: 1px dashed rgba(255,255,255,0.15);
+  border-radius: 50%;
+  animation: rotateOrbit var(--orbit-duration, 60s) linear infinite;
+}
+
+@keyframes rotateOrbit {
+  0%   { transform: rotate(0deg) translateX(var(--orbit-radius, 100px)) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(var(--orbit-radius, 100px)) rotate(-360deg); }
+}
